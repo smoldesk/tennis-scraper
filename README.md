@@ -2,6 +2,8 @@
 
 ![Tennis Scraper](https://raw.githubusercontent.com/smoldesk/apify-scrapers/main/assets/tennis/banner.webp)
 
+> **Status (18 Dec 2026):** the data source, tennisexplorer.com, stopped being available on 16 Dec 2026 (it now redirects every page to another site). **This Actor is paused for maintenance and returns no data.** Nothing is charged for runs that return nothing.
+
 Scrape live tennis scores, results, upcoming matches, betting odds, head-to-head and ATP/WTA rankings. ATP, WTA, Challenger and ITF. No login. Runs on [Apify](https://apify.com/smoldesk/tennis-scraper).
 
 ## What you get
